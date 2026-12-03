@@ -29,7 +29,7 @@ Key components of this repository include:
 |   
 │
 ├── scripts/
-|   ├── cox and 
+|   ├── cox_and_HR_for_LLM_grade_METABRIC.R 
 │   ├── METABRIC_analysis.R
 │   ├── TCGA_analysis.R
 │   ├── download_reports.py
