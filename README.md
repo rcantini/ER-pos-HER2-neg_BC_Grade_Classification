@@ -23,9 +23,13 @@ Key components of this repository include:
 ├── notebooks/
 │   ├── METABRIC_classification.ipynb
 │   ├── TCGA_clustering_ER+.ipynb
-│   └── metrics.ipynb
+│   ├── TCGA_eval.ipynb
+|   ├── cluster_vs_grade_eval.ipynb
+|   └── metrics.ipynb
+|   
 │
 ├── scripts/
+|   ├── cox and 
 │   ├── METABRIC_analysis.R
 │   ├── TCGA_analysis.R
 │   ├── download_reports.py
